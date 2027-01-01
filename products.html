@@ -2,165 +2,313 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>KITE | Product Details</title>
-  <link rel="stylesheet" href="style.css">
-  <style>
-    .product-detail {
-      max-width: 1100px;
-      margin: 60px auto;
-      padding: 20px;
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 40px;
-      align-items: center;
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KITE | All Products</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    color: #111827;
+    background: #f5f7fc;
+}
+
+.container {
+    max-width: 1180px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+header {
+    background: white;
+    border-bottom: 1px solid #e5e7eb;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.header-content {
+    min-height: 85px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    color: #111827;
+    text-decoration: none;
+    font-size: 27px;
+    font-weight: 800;
+}
+
+.logo small {
+    display: block;
+    color: #eab308;
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-top: 4px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+nav a {
+    color: #172033;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.nav-button {
+    background: #ffca05;
+    padding: 13px 20px;
+    border-radius: 8px;
+    color: #111827;
+    font-weight: 700;
+}
+
+.page-heading {
+    text-align: center;
+    padding: 75px 0 25px;
+}
+
+.section-label {
+    color: #4169e1;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.page-heading h1 {
+    font-size: 38px;
+    margin-bottom: 16px;
+}
+
+.page-heading p {
+    color: #737d8d;
+    line-height: 1.8;
+    font-size: 14px;
+    max-width: 650px;
+    margin: auto;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 35px 0 85px;
+}
+
+.product-card {
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 15px;
+    padding: 17px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+}
+
+.product-card img {
+    width: 100%;
+    height: 205px;
+    object-fit: cover;
+    border-radius: 10px;
+    background: #e5e7eb;
+}
+
+.product-card h3 {
+    font-size: 17px;
+    margin: 18px 0 12px;
+}
+
+.product-card p {
+    color: #737d8d;
+    font-size: 13px;
+    line-height: 1.7;
+    min-height: 45px;
+}
+
+.card-button {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 12px 20px;
+    border-radius: 7px;
+    background: #111827;
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.card-button:hover {
+    background: #ffca05;
+    color: #111827;
+}
+
+footer {
+    background: #111827;
+    color: white;
+    text-align: center;
+    padding: 28px 15px;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+@media(max-width: 850px) {
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 600px) {
+    .header-content {
+        flex-direction: column;
+        gap: 16px;
+        padding: 18px 0;
     }
 
-    .product-detail img {
-      width: 100%;
-      border-radius: 16px;
-      object-fit: cover;
+    nav {
+        gap: 13px;
+        flex-wrap: wrap;
+        justify-content: center;
     }
 
-    .product-info h1 {
-      color: #102b50;
-      margin-bottom: 15px;
+    nav a {
+        font-size: 12px;
     }
 
-    .product-info p {
-      line-height: 1.8;
-      margin-bottom: 20px;
-    }
-
-    .back-link {
-      display: inline-block;
-      margin: 25px;
-      color: #102b50;
-      text-decoration: none;
-      font-weight: bold;
-    }
-
-    @media (max-width: 700px) {
-      .product-detail {
+    .product-grid {
         grid-template-columns: 1fr;
-        margin: 20px auto;
-      }
     }
-  </style>
+
+    .page-heading h1 {
+        font-size: 30px;
+    }
+}
+</style>
 </head>
 
 <body>
 
-  <header class="header">
-    <a href="index.html">
-      <img src="images/logo.png" alt="KITE Logo" style="height:60px;">
-    </a>
-    <nav>
-      <a href="index.html">Home</a>
-      <a href="products.html">Products</a>
-      <a href="index.html#contact">Contact</a>
-    </nav>
-  </header>
+<header>
+    <div class="container header-content">
+        <a href="index.html" class="logo">
+            KITE
+            <small>BRANDING SOLUTIONS</small>
+        </a>
 
-  <a class="back-link" href="products.html">← Back to Products</a>
-
-  <main class="product-detail">
-    <div>
-      <img id="productImage" src="" alt="Product image">
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="product.html">Products</a>
+            <a href="index.html#contact">Contact</a>
+            <a class="nav-button" href="https://wa.me/919847170154" target="_blank">
+                WhatsApp Us
+            </a>
+        </nav>
     </div>
+</header>
 
-    <div class="product-info">
-      <h1 id="productName">Product Name</h1>
-      <p id="productDescription">Product description</p>
-      <a id="whatsappLink" class="btn" href="#" target="_blank">
-        Enquire on WhatsApp
-      </a>
-    </div>
-  </main>
+<main class="container">
 
-  <script>
-    const products = {
-      "led-slim-board": {
-        name: "LED Slim Board",
-        image: "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=80",
-        description: "Modern LED slim boards for attractive and professional business advertising. Ideal for shops, showrooms and commercial spaces."
-      },
+    <section class="page-heading">
+        <div class="section-label">OUR PRODUCTS</div>
+        <h1>Explore All Our Products</h1>
+        <p>
+            Explore our signage, printing and promotional products
+            designed to help your business stand out.
+        </p>
+    </section>
 
-      "lollipop-board": {
-        name: "Lollipop Sign Board",
-        image: "https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&w=900&q=80",
-        description: "Eye-catching lollipop sign boards designed to improve your business visibility and attract customers."
-      },
+    <section class="product-grid">
 
-      "newspaper-box": {
-        name: "Newspaper Display Box",
-        image: "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
-        description: "Durable and attractive newspaper display boxes for organised newspaper distribution and display."
-      },
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=700&q=80" alt="LED Slim Board">
+            <h3>LED Slim Board</h3>
+            <p>Modern illuminated boards for attractive business advertising.</p>
+            <a class="card-button" href="product-details.html?product=led-slim-board">View Details →</a>
+        </div>
 
-      "tshirt-printing": {
-        name: "T-Shirt Printing",
-        image: "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80",
-        description: "Custom T-shirt printing for businesses, events, promotions, teams and special occasions."
-      },
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&w=700&q=80" alt="Lollipop Sign Board">
+            <h3>Lollipop Sign Board</h3>
+            <p>Attractive outdoor sign boards to make your business visible.</p>
+            <a class="card-button" href="product-details.html?product=lollipop-board">View Details →</a>
+        </div>
 
-      "advertising-umbrella": {
-        name: "Advertising Umbrella",
-        image: "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=80",
-        description: "Promotional umbrellas that help display your brand and increase visibility during outdoor activities."
-      },
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=700&q=80" alt="Newspaper Display Box">
+            <h3>Newspaper Display Box</h3>
+            <p>Practical display solutions for printed newspaper materials.</p>
+            <a class="card-button" href="product-details.html?product=newspaper-box">View Details →</a>
+        </div>
 
-      "printing-products": {
-        name: "Printing Products",
-        image: "https://images.unsplash.com/photo-1503428593586-e225b39bddfe?auto=format&fit=crop&w=900&q=80",
-        description: "Printing solutions for business promotions, marketing materials and everyday business needs."
-      },
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=700&q=80" alt="T-Shirt Printing">
+            <h3>T-Shirt Printing</h3>
+            <p>Custom printed T-shirts for brands, teams and events.</p>
+            <a class="card-button" href="product-details.html?product=tshirt-printing">View Details →</a>
+        </div>
 
-      "display-stands": {
-        name: "Display Stands",
-        image: "https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=900&q=80",
-        description: "Practical display stands for presenting products, promotional materials and advertising messages."
-      },
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=80" alt="Advertising Umbrella">
+            <h3>Advertising Umbrella</h3>
+            <p>Promotional umbrellas with customised branding.</p>
+            <a class="card-button" href="product-details.html?product=advertising-umbrella">View Details →</a>
+        </div>
 
-      /* NEW PRODUCT 1 */
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1503428593586-e225b39bddfe?auto=format&fit=crop&w=700&q=80" alt="Printing Products">
+            <h3>Printing Products</h3>
+            <p>Printing solutions for business promotions and marketing.</p>
+            <a class="card-button" href="product-details.html?product=printing-products">View Details →</a>
+        </div>
 
-      "table-top": {
-        name: "Table Top",
-        image: "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=80",
-        description: "Slim and stylish advertising boards designed to be placed on top of tables, desks and counters. Ideal for displaying promotional messages, brand information and advertisements."
-      },
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=700&q=80" alt="Display Stands">
+            <h3>Display Stands</h3>
+            <p>Practical stands for products and promotional materials.</p>
+            <a class="card-button" href="product-details.html?product=display-stands">View Details →</a>
+        </div>
 
-      /* NEW PRODUCT 2 */
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=700&q=80" alt="Table Top">
+            <h3>Table Top</h3>
+            <p>Slim advertising display boards for tables, desks and counters.</p>
+            <a class="card-button" href="product-details.html?product=table-top">View Details →</a>
+        </div>
 
-      "roller-banner": {
-        name: "Roller Banner",
-        image: "https://images.unsplash.com/photo-1504274066651-8d31a536b11a?auto=format&fit=crop&w=900&q=80",
-        description: "Portable roll-up advertising banners that can be pulled up for display and rolled back into their base after use. Ideal for exhibitions, events, shops and promotional activities."
-      }
-    };
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1504274066651-8d31a536b11a?auto=format&fit=crop&w=700&q=80" alt="Roller Banner">
+            <h3>Roller Banner</h3>
+            <p>Portable pull-up banners that roll back into their base for storage.</p>
+            <a class="card-button" href="product-details.html?product=roller-banner">View Details →</a>
+        </div>
 
-    const params = new URLSearchParams(window.location.search);
-    const productId = params.get("product");
-    const product = products[productId];
+    </section>
 
-    if (product) {
-      document.getElementById("productName").textContent = product.name;
-      document.getElementById("productDescription").textContent = product.description;
-      document.getElementById("productImage").src = product.image;
-      document.getElementById("productImage").alt = product.name;
+</main>
 
-      const message = encodeURIComponent(
-        "Hello KITE, I would like to enquire about " + product.name + "."
-      );
-
-      document.getElementById("whatsappLink").href =
-        "https://wa.me/919847170154?text=" + message;
-    } else {
-      document.querySelector(".product-detail").innerHTML =
-        "<h2>Product not found. Please visit our Products page.</h2>";
-    }
-  </script>
+<footer>
+    <strong>KITE Branding Solutions</strong>
+    <p>Creative Branding. Better Visibility.</p>
+    <p>© 2027 KITE Branding Solutions. All Rights Reserved.</p>
+</footer>
 
 </body>
 </html>

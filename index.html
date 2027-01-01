@@ -1,614 +1,713 @@
 
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>KITE | Premium Signage & Promo Products</title>
+<title>KITE Branding Solutions</title>
 
-    <meta name="description" content="KITE - Premium signage and promotional products in Kottayam, Kerala.">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
 
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+body {
+    background: #f5f7fa;
+    color: #17243a;
+}
 
-    <link rel="stylesheet" href="style.css">
+header {
+    background: #ffffff;
+    padding: 15px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.06);
+}
 
-    <style>
+.logo {
+    font-size: 30px;
+    font-weight: 800;
+    color: #102a50;
+    text-decoration: none;
+    letter-spacing: 2px;
+}
 
-        /* HOMEPAGE PRODUCTS SECTION */
+.logo span {
+    color: #f5c400;
+}
 
-        .home-products {
-            padding: 80px 0;
-            background: #ffffff;
-        }
+nav a {
+    color: #17243a;
+    text-decoration: none;
+    margin-left: 25px;
+    font-weight: 500;
+    transition: 0.3s;
+}
 
-        .home-products-heading {
-            text-align: center;
-            max-width: 650px;
-            margin: 0 auto 40px;
-        }
+nav a:hover {
+    color: #e5b600;
+}
 
-        .home-products-heading span {
-            color: #315bff;
-            font-size: 12px;
-            font-weight: 800;
-            letter-spacing: 2px;
-        }
+.hero {
+    min-height: 550px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 75px 8%;
+    gap: 40px;
+    background: #ffffff;
+}
 
-        .home-products-heading h2 {
-            color: #10182d;
-            font-size: 38px;
-            margin: 10px 0;
-        }
+.hero-content {
+    max-width: 580px;
+}
 
-        .home-products-heading p {
-            color: #647087;
-            font-size: 15px;
-        }
+.hero-content h1 {
+    font-size: 55px;
+    line-height: 1.2;
+    color: #102a50;
+}
 
-        .home-product-grid {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 20px;
-        }
+.hero-content h1 span {
+    color: #e5b600;
+}
 
-        .home-product-card {
-            background: #f6f8fc;
-            border: 1px solid #e0e7f1;
-            border-radius: 14px;
-            padding: 18px;
-            text-align: center;
-            transition: 0.3s ease;
-            overflow: hidden;
-        }
+.hero-content p {
+    margin: 25px 0;
+    font-size: 17px;
+    line-height: 1.8;
+    color: #626d7c;
+}
 
-        .home-product-card:hover {
-            transform: translateY(-6px);
-            box-shadow: 0 12px 30px rgba(16, 24, 45, 0.10);
-        }
+.btn {
+    display: inline-block;
+    padding: 14px 30px;
+    background: #102a50;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: 0.3s;
+}
 
-        .home-product-image {
-            width: 100%;
-            height: 190px;
-            object-fit: cover;
-            border-radius: 10px;
-            margin-bottom: 18px;
-            display: block;
-        }
+.btn:hover {
+    background: #e5b600;
+    color: #102a50;
+}
 
-        .home-product-card h3 {
-            color: #10182d;
-            font-size: 17px;
-            margin-bottom: 10px;
-        }
+.hero-image {
+    width: 48%;
+}
 
-        .home-product-card p {
-            color: #647087;
-            font-size: 13px;
-            line-height: 1.6;
-        }
+.hero-image img {
+    width: 100%;
+    border-radius: 15px;
+    object-fit: cover;
+    min-height: 320px;
+}
 
-        .home-products-button {
-            text-align: center;
-            margin-top: 35px;
-        }
+/* ABOUT SECTION */
 
+.about {
+    padding: 75px 8%;
+    text-align: center;
+}
 
-        /* KITE CONTACT SECTION */
+.section-title {
+    font-size: 36px;
+    color: #102a50;
+    text-align: center;
+    margin-bottom: 15px;
+}
 
-        .kite-contact {
-            padding: 80px 0;
-            background: #f4f7fc;
-        }
+.section-description {
+    text-align: center;
+    color: #697586;
+    max-width: 700px;
+    margin: 0 auto 40px;
+    line-height: 1.8;
+}
 
-        .kite-contact-heading {
-            text-align: center;
-            max-width: 650px;
-            margin: 0 auto 45px;
-        }
+.about-content {
+    max-width: 850px;
+    margin: auto;
+    line-height: 1.9;
+    color: #626d7c;
+}
 
-        .kite-contact-heading span {
-            color: #315bff;
-            font-size: 12px;
-            font-weight: 800;
-            letter-spacing: 2px;
-        }
+/* PRODUCTS SECTION */
 
-        .kite-contact-heading h2 {
-            color: #10182d;
-            font-size: 36px;
-            margin: 12px 0;
-        }
+.products {
+    padding: 80px 8%;
+    background: #ffffff;
+}
 
-        .kite-contact-heading p {
-            color: #647087;
-            line-height: 1.7;
-        }
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 28px;
+    margin-top: 40px;
+}
 
-        .kite-contact-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 22px;
-        }
+.product-card {
+    background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(16,42,80,0.09);
+    transition: 0.3s;
+    border: 1px solid #edf0f4;
+}
 
-        .kite-contact-card {
-            background: #ffffff;
-            padding: 30px 20px;
-            border-radius: 14px;
-            text-align: center;
-            border: 1px solid #e0e7f1;
-            transition: 0.3s ease;
-        }
+.product-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 30px rgba(16,42,80,0.14);
+}
 
-        .kite-contact-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 12px 28px rgba(16, 24, 45, 0.09);
-        }
+.product-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+    background: #e9edf2;
+}
 
-        .kite-contact-icon {
-            font-size: 35px;
-            margin-bottom: 15px;
-        }
+.product-card-content {
+    padding: 20px;
+}
 
-        .kite-contact-card h3 {
-            color: #10182d;
-            margin-bottom: 10px;
-        }
+.product-card h3 {
+    color: #102a50;
+    font-size: 19px;
+    margin-bottom: 10px;
+}
 
-        .kite-contact-card p {
-            color: #647087;
-            font-size: 14px;
-            margin-bottom: 15px;
-        }
+.product-card p {
+    color: #697586;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
 
-        .kite-contact-card a {
-            color: #315bff;
-            font-weight: 700;
-            text-decoration: none;
-        }
+.card-btn {
+    display: inline-block;
+    background: #f5c400;
+    color: #102a50;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
 
-        .kite-contact-button {
-            text-align: center;
-            margin-top: 35px;
-        }
+.card-btn:hover {
+    background: #102a50;
+    color: #ffffff;
+}
 
-        .kite-contact-button a {
-            display: inline-block;
-            background: #f5d928;
-            color: #10182d;
-            padding: 15px 28px;
-            border-radius: 8px;
-            font-weight: 800;
-            text-decoration: none;
-            transition: 0.3s ease;
-        }
+/* WHY CHOOSE US */
 
-        .kite-contact-button a:hover {
-            transform: translateY(-3px);
-        }
+.why-us {
+    padding: 75px 8%;
+    text-align: center;
+}
 
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
 
-        /* RESPONSIVE DESIGN */
+.feature {
+    background: #ffffff;
+    padding: 30px 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
 
-        @media (max-width: 850px) {
+.feature h3 {
+    color: #102a50;
+    margin-bottom: 10px;
+}
 
-            .home-product-grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
+.feature p {
+    color: #697586;
+    font-size: 14px;
+    line-height: 1.7;
+}
 
-        }
+/* CONTACT SECTION */
 
-        @media (max-width: 700px) {
+.contact {
+    padding: 75px 8%;
+    background: #ffffff;
+    text-align: center;
+}
 
-            .kite-contact {
-                padding: 55px 0;
-            }
+.contact-details {
+    margin-top: 30px;
+    line-height: 2.3;
+    color: #626d7c;
+}
 
-            .kite-contact-heading h2 {
-                font-size: 28px;
-            }
+.contact-details strong {
+    color: #102a50;
+}
 
-            .kite-contact-grid {
-                grid-template-columns: 1fr;
-            }
+/* FOOTER */
 
-        }
+footer {
+    background: #102a50;
+    color: #ffffff;
+    text-align: center;
+    padding: 30px 8%;
+}
 
-        @media (max-width: 500px) {
+footer h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
 
-            .home-products {
-                padding: 55px 0;
-            }
+footer span {
+    color: #f5c400;
+}
 
-            .home-products-heading h2 {
-                font-size: 29px;
-            }
+footer p {
+    font-size: 13px;
+    margin-top: 8px;
+}
 
-            .home-product-grid {
-                grid-template-columns: 1fr;
-            }
+/* WHATSAPP BUTTON */
 
-            .home-product-image {
-                height: 210px;
-            }
+.whatsapp {
+    position: fixed;
+    bottom: 22px;
+    right: 22px;
+    background: #25D366;
+    color: #ffffff;
+    padding: 13px 20px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    z-index: 999;
+}
 
-        }
+/* MOBILE RESPONSIVE */
 
-    </style>
+@media(max-width: 850px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
 
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+        font-size: 13px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-content h1 {
+        font-size: 40px;
+    }
+
+    .hero-image {
+        width: 100%;
+    }
+}
+
+@media(max-width: 480px) {
+    .section-title {
+        font-size: 29px;
+    }
+
+    .hero-content h1 {
+        font-size: 34px;
+    }
+
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
 </head>
-
 
 <body>
 
-    <!-- HEADER START -->
+<!-- HEADER -->
 
-    <header class="header">
+<header>
+    <a href="#home" class="logo">KITE<span>.</span></a>
 
-        <div class="container navbar">
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#products">Products</a>
+        <a href="#why-us">Why KITE</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
 
-            <a href="index.html" class="logo">
-                <img src="images/logo.png" alt="KITE Logo">
-                <span>KITE</span>
-            </a>
 
-            <nav class="navigation">
+<!-- HOME SECTION -->
 
-                <a href="index.html">Home</a>
+<section class="hero" id="home">
 
-                <a href="products.html">Products</a>
+    <div class="hero-content">
+        <h1>
+            Creative <span>Branding</span><br>
+            Solutions
+        </h1>
 
-                <a href="#contact">Contact</a>
+        <p>
+            KITE Branding Solutions provides creative and customised
+            branding products for businesses. From illuminated sign
+            boards to promotional displays, we help your brand stand out.
+        </p>
 
-                <a href="https://wa.me/919847170154"
-                   class="nav-button"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    WhatsApp Us
+        <a class="btn"
+           href="https://wa.me/919847170154">
+           Get in Touch
+        </a>
+    </div>
+
+    <div class="hero-image">
+        <img
+        src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1000&q=85"
+        alt="Modern business branding">
+    </div>
+
+</section>
+
+
+<!-- ABOUT SECTION -->
+
+<section class="about" id="about">
+
+    <h2 class="section-title">About KITE</h2>
+
+    <p class="section-description">
+        Bringing your brand ideas to life through creative
+        advertising and branding solutions.
+    </p>
+
+    <div class="about-content">
+        <p>
+            KITE Branding Solutions focuses on providing quality
+            branding and advertising products for businesses,
+            organisations and individuals. We offer customised
+            solutions designed to improve brand visibility and
+            create a lasting impression.
+        </p>
+    </div>
+
+</section>
+
+
+<!-- PRODUCTS SECTION -->
+
+<section class="products" id="products">
+
+    <h2 class="section-title">Our Products</h2>
+
+    <p class="section-description">
+        Explore our range of advertising, display and promotional
+        branding products.
+    </p>
+
+    <div class="product-grid">
+
+        <!-- PRODUCT 1 -->
+
+        <div class="product-card">
+            <img
+            src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80"
+            alt="LED Slim Light Board">
+
+            <div class="product-card-content">
+                <h3>LED Slim Light Boards</h3>
+                <p>
+                    Modern illuminated LED sign boards for shops,
+                    offices and businesses.
+                </p>
+                <a class="card-btn"
+                   href="https://wa.me/919847170154?text=I%20am%20interested%20in%20LED%20Slim%20Light%20Boards">
+                   Enquire Now
                 </a>
-
-            </nav>
-
+            </div>
         </div>
 
-    </header>
 
-    <!-- HEADER END -->
+        <!-- PRODUCT 2 -->
 
+        <div class="product-card">
+            <img
+            src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80"
+            alt="Custom T-shirt Printing">
 
-    <main>
-
-        <!-- HERO SECTION START -->
-
-        <section class="hero">
-
-            <div class="container hero-grid">
-
-                <div class="hero-content">
-
-                    <div class="hero-label">
-                        <span class="green-dot"></span>
-                        SERVING CUSTOMERS ACROSS KERALA
-                    </div>
-
-                    <h1>
-                        Grow Your
-                        <span>Brand Visibility</span>
-                        With Premium Signage & Promo Products
-                    </h1>
-
-                    <p>
-                        KITE provides premium LED boards,
-                        lollipop signs, newspaper boxes,
-                        T-shirt printing, advertising umbrellas
-                        and complete branding solutions.
-
-                        Quality products, attractive designs
-                        and reliable service from Kottayam, Kerala.
-                    </p>
-
-                    <div class="hero-buttons">
-
-                        <a href="#products" class="primary-button">
-                            View Products ↗
-                        </a>
-
-                        <a href="https://wa.me/919847170154"
-                           class="yellow-button"
-                           target="_blank"
-                           rel="noopener noreferrer">
-                            WhatsApp Now
-                        </a>
-
-                    </div>
-
-                    <div class="hero-stats">
-
-                        <div class="stat">
-                            <h3>Premium</h3>
-                            <p>PRODUCT QUALITY</p>
-                        </div>
-
-                        <div class="stat">
-                            <h3>Kerala</h3>
-                            <p>DELIVERY</p>
-                        </div>
-
-                        <div class="stat">
-                            <h3>Custom</h3>
-                            <p>DESIGN OPTIONS</p>
-                        </div>
-
-                    </div>
-
-                </div>
-
-
-                <div class="hero-visual">
-
-                    <img
-                        src="images/hero.jpg"
-                        alt="KITE Premium Signage Products"
-                        class="hero-image"
-                    >
-
-                    <div class="floating-card">
-
-                        <div class="floating-icon">✓</div>
-
-                        <div>
-                            <h4>Premium Branding</h4>
-                            <p>Make your business stand out</p>
-                        </div>
-
-                    </div>
-
-                </div>
-
+            <div class="product-card-content">
+                <h3>T-Shirt Printing</h3>
+                <p>
+                    Custom printed T-shirts for companies,
+                    schools, events and promotions.
+                </p>
+                <a class="card-btn"
+                   href="https://wa.me/919847170154?text=I%20am%20interested%20in%20T-Shirt%20Printing">
+                   Enquire Now
+                </a>
             </div>
-
-        </section>
-
-        <!-- HERO SECTION END -->
-
-
-        <!-- PRODUCTS PREVIEW SECTION START -->
-
-        <section class="home-products" id="products">
-
-            <div class="container">
-
-                <div class="home-products-heading">
-
-                    <span>WHAT WE OFFER</span>
-
-                    <h2>Our Popular Products</h2>
-
-                    <p>
-                        Explore our signage, printing and promotional products
-                        designed to help your business stand out.
-                    </p>
-
-                </div>
-
-
-                <div class="home-product-grid">
-
-                    <!-- PRODUCT 1 -->
-
-                    <div class="home-product-card">
-
-                        <img
-                            class="home-product-image"
-                            src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=700&q=80"
-                            alt="LED Slim Board"
-                        >
-
-                        <h3>LED Slim Board</h3>
-
-                        <p>
-                            Modern illuminated boards for business advertising.
-                        </p>
-
-                    </div>
-
-
-                    <!-- PRODUCT 2 -->
-
-                    <div class="home-product-card">
-
-                        <img
-                            class="home-product-image"
-                            src="https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&w=700&q=80"
-                            alt="Lollipop Sign Board"
-                        >
-
-                        <h3>Lollipop Sign Board</h3>
-
-                        <p>
-                            Attractive sign boards to make your business visible.
-                        </p>
-
-                    </div>
-
-
-                    <!-- PRODUCT 3 -->
-
-                    <div class="home-product-card">
-
-                        <img
-                            class="home-product-image"
-                            src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=700&q=80"
-                            alt="Newspaper Display Box"
-                        >
-
-                        <h3>Newspaper Display Box</h3>
-
-                        <p>
-                            Practical display solutions for printed materials.
-                        </p>
-
-                    </div>
-
-
-                    <!-- PRODUCT 4 -->
-
-                    <div class="home-product-card">
-
-                        <img
-                            class="home-product-image"
-                            src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=700&q=80"
-                            alt="T-Shirt Printing"
-                        >
-
-                        <h3>T-Shirt Printing</h3>
-
-                        <p>
-                            Custom printed T-shirts for brands and events.
-                        </p>
-
-                    </div>
-
-                </div>
-
-
-                <div class="home-products-button">
-
-                    <a href="products.html" class="primary-button">
-                        View All Products →
-                    </a>
-
-                </div>
-
-            </div>
-
-        </section>
-
-        <!-- PRODUCTS PREVIEW SECTION END -->
-
-
-        <!-- CONTACT SECTION START -->
-
-        <section class="kite-contact" id="contact">
-
-            <div class="container">
-
-                <div class="kite-contact-heading">
-
-                    <span>GET IN TOUCH</span>
-
-                    <h2>Let's Grow Your Brand Together</h2>
-
-                    <p>
-                        Looking for signage, printing or promotional products?
-                        Contact KITE and let's discuss your requirements.
-                    </p>
-
-                </div>
-
-
-                <div class="kite-contact-grid">
-
-                    <!-- WHATSAPP CONTACT -->
-
-                    <div class="kite-contact-card">
-
-                        <div class="kite-contact-icon">📱</div>
-
-                        <h3>WhatsApp / Phone</h3>
-
-                        <p>9847170154</p>
-
-                        <a href="https://wa.me/919847170154"
-                           target="_blank"
-                           rel="noopener noreferrer">
-                            Chat with us →
-                        </a>
-
-                    </div>
-
-
-                    <!-- EMAIL CONTACT -->
-
-                    <div class="kite-contact-card">
-
-                        <div class="kite-contact-icon">✉️</div>
-
-                        <h3>Email</h3>
-
-                        <p>indiakyro@gmail.com</p>
-
-                        <a href="mailto:indiakyro@gmail.com">
-                            Send an email →
-                        </a>
-
-                    </div>
-
-
-                    <!-- ADDRESS -->
-
-                    <div class="kite-contact-card">
-
-                        <div class="kite-contact-icon">📍</div>
-
-                        <h3>Our Location</h3>
-
-                        <p>Kottayam 686020, Kerala, India</p>
-
-                        <a href="https://www.google.com/maps/search/?api=1&query=Kottayam+686020+Kerala+India"
-                           target="_blank"
-                           rel="noopener noreferrer">
-                            View on Map →
-                        </a>
-
-                    </div>
-
-                </div>
-
-
-                <div class="kite-contact-button">
-
-                    <a href="https://wa.me/919847170154"
-                       target="_blank"
-                       rel="noopener noreferrer">
-                        Contact KITE on WhatsApp
-                    </a>
-
-                </div>
-
-            </div>
-
-        </section>
-
-        <!-- CONTACT SECTION END -->
-
-    </main>
-
-
-    <!-- FOOTER START -->
-
-    <footer class="footer">
-
-        <div class="container">
-
-            <p>© 2026 KITE. All rights reserved.</p>
-
         </div>
 
-    </footer>
 
-    <!-- FOOTER END -->
+        <!-- PRODUCT 3 -->
+
+        <div class="product-card">
+            <img
+            src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80"
+            alt="Advertising Umbrella">
+
+            <div class="product-card-content">
+                <h3>Advertising Umbrellas</h3>
+                <p>
+                    Promotional umbrellas with customised
+                    branding for businesses and events.
+                </p>
+                <a class="card-btn"
+                   href="https://wa.me/919847170154?text=I%20am%20interested%20in%20Advertising%20Umbrellas">
+                   Enquire Now
+                </a>
+            </div>
+        </div>
 
 
-    <!-- JAVASCRIPT CONNECTION -->
+        <!-- PRODUCT 4 -->
 
-    <script src="script.js"></script>
+        <div class="product-card">
+            <img
+            src="https://images.unsplash.com/photo-1486312338219-ce68e2c6b7d?auto=format&fit=crop&w=900&q=80"
+            alt="Lollipop Sign Board">
+
+            <div class="product-card-content">
+                <h3>Lollipop Sign Boards</h3>
+                <p>
+                    Eye-catching outdoor sign boards for
+                    advertising and business branding.
+                </p>
+                <a class="card-btn"
+                   href="https://wa.me/919847170154?text=I%20am%20interested%20in%20Lollipop%20Sign%20Boards">
+                   Enquire Now
+                </a>
+            </div>
+        </div>
+
+
+        <!-- PRODUCT 5 -->
+
+        <div class="product-card">
+            <img
+            src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&w=900&q=80"
+            alt="Newspaper Box">
+
+            <div class="product-card-content">
+                <h3>Newspaper Boxes</h3>
+                <p>
+                    Durable branded newspaper boxes for
+                    residential and commercial use.
+                </p>
+                <a class="card-btn"
+                   href="https://wa.me/919847170154?text=I%20am%20interested%20in%20Newspaper%20Boxes">
+                   Enquire Now
+                </a>
+            </div>
+        </div>
+
+
+        <!-- PRODUCT 6 - NEW -->
+
+        <div class="product-card">
+            <img
+            src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=80"
+            alt="Table Top Advertising Board">
+
+            <div class="product-card-content">
+                <h3>Table Top</h3>
+                <p>
+                    Slim and stylish advertising display boards
+                    designed to be placed on tables, desks
+                    and counters.
+                </p>
+                <a class="card-btn"
+                   href="https://wa.me/919847170154?text=I%20am%20interested%20in%20Table%20Top%20Boards">
+                   Enquire Now
+                </a>
+            </div>
+        </div>
+
+
+        <!-- PRODUCT 7 - NEW -->
+
+        <div class="product-card">
+            <img
+            src="https://images.unsplash.com/photo-1504274066651-8d31a536b11a?auto=format&fit=crop&w=900&q=80"
+            alt="Roller Banner Display">
+
+            <div class="product-card-content">
+                <h3>Roller Banner</h3>
+                <p>
+                    Portable roll-up advertising banners that
+                    can be pulled up for display and rolled
+                    back into their base for easy storage.
+                </p>
+                <a class="card-btn"
+                   href="https://wa.me/919847170154?text=I%20am%20interested%20in%20Roller%20Banners">
+                   Enquire Now
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- WHY CHOOSE KITE -->
+
+<section class="why-us" id="why-us">
+
+    <h2 class="section-title">Why Choose KITE?</h2>
+
+    <p class="section-description">
+        We aim to make your brand more visible with
+        creative and customised solutions.
+    </p>
+
+    <div class="features">
+
+        <div class="feature">
+            <h3>Quality Products</h3>
+            <p>
+                Focus on quality materials and professional finishing.
+            </p>
+        </div>
+
+        <div class="feature">
+            <h3>Custom Branding</h3>
+            <p>
+                Branding solutions designed around your requirements.
+            </p>
+        </div>
+
+        <div class="feature">
+            <h3>Creative Designs</h3>
+            <p>
+                Attractive displays that help your business stand out.
+            </p>
+        </div>
+
+        <div class="feature">
+            <h3>Customer Support</h3>
+            <p>
+                Assistance throughout your product enquiry and order.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT SECTION -->
+
+<section class="contact" id="contact">
+
+    <h2 class="section-title">Contact Us</h2>
+
+    <p class="section-description">
+        Have a branding requirement? Get in touch with us.
+    </p>
+
+    <div class="contact-details">
+
+        <p>
+            <strong>Business:</strong>
+            KITE Branding Solutions
+        </p>
+
+        <p>
+            <strong>Phone:</strong>
+            9847170154
+        </p>
+
+        <p>
+            <strong>Email:</strong>
+            indiakyro@gmail.com
+        </p>
+
+        <p>
+            <strong>Location:</strong>
+            Kottayam - 686020, Kerala, India
+        </p>
+
+    </div>
+
+    <br>
+
+    <a class="btn"
+       href="https://wa.me/919847170154">
+       Contact on WhatsApp
+    </a>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <h3>KITE<span>.</span> Branding Solutions</h3>
+
+    <p>Creative Branding. Better Visibility.</p>
+
+    <p>
+        © 2027 KITE Branding Solutions.
+        All Rights Reserved.
+    </p>
+
+</footer>
+
+
+<!-- FLOATING WHATSAPP BUTTON -->
+
+<a class="whatsapp"
+   href="https://wa.me/919847170154"
+   target="_blank">
+   WhatsApp Us
+</a>
 
 </body>
-
 </html>
+
 
